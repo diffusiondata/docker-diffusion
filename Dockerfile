@@ -1,1 +1,1 @@
-FROM pushtechnology/diffusion:6.12.2-ab670b27
+FROM pushtechnology/diffusion:6.12.3-1e242ad0
