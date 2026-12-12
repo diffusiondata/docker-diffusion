@@ -1,1 +1,1 @@
-FROM pushtechnology/diffusion:6.11.8-490f8a45
+FROM pushtechnology/diffusion:6.11.9-c842f337
